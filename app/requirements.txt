@@ -1,0 +1,12 @@
+pandas==2.3.3
+numpy==2.3.5
+yfinance==0.2.66
+xgboost==2.1.0
+optuna==3.6.1
+scikit-learn==1.7.2
+shap==0.52.0
+matplotlib==3.9.2
+requests==2.32.3
+python-dotenv==1.0.1
+google-genai==0.7.0
+pytest==8.3.3

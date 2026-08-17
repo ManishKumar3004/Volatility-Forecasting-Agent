@@ -1,0 +1,240 @@
+{
+  "timestamp": "2026-08-15_1645",
+  "n_tickers": 127,
+  "n_features": 50,
+  "optuna_best_params": {
+    "max_depth": 3,
+    "learning_rate": 0.03259707356763718,
+    "n_estimators": 483,
+    "subsample": 0.7246125844167055,
+    "colsample_bytree": 0.9905764631811983,
+    "reg_alpha": 0.9925478606476915,
+    "reg_lambda": 0.8270181398549684
+  },
+  "optuna_trials_run": 16,
+  "data_integrity": {
+    "no_duplicates": {
+      "duplicate_rows": 0,
+      "passed": true
+    },
+    "no_missing_values": {
+      "nan_count": 0,
+      "passed": true
+    },
+    "no_bad_prices": {
+      "bad_prices": 0,
+      "high_less_than_low": 0,
+      "passed": true
+    },
+    "crisis_2007_coverage": {
+      "earliest_usable_date": "2007-03-30",
+      "crisis_start_target": "2007-08-01",
+      "passed": true
+    },
+    "no_lookahead_spot_check": {
+      "first_valid_index": 0,
+      "passed": false
+    },
+    "all_passed": false
+  },
+  "split_integrity": {
+    "no_overlap": {
+      "train_val_overlap": 0,
+      "val_test_overlap": 0,
+      "train_test_overlap": 0,
+      "passed": true
+    },
+    "chronological_order": {
+      "train_max_date": "2019-12-31",
+      "val_min_date": "2020-01-02",
+      "val_max_date": "2021-12-31",
+      "test_min_date": "2022-01-03",
+      "passed": true
+    },
+    "consistent_columns": {
+      "n_features": 50,
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "performance": {
+    "overfitting": {
+      "train": {
+        "rmse": 0.006292082573663157,
+        "mae": 0.003373677283340515,
+        "r2": 0.7628172202337731
+      },
+      "val": {
+        "rmse": 0.009668869176771991,
+        "mae": 0.005098170152779474,
+        "r2": 0.7062107194719671
+      },
+      "rmse_gap": 0.0033767866031088343
+    },
+    "val_metrics": {
+      "rmse": 0.009668869176771991,
+      "mae": 0.005098170152779474,
+      "r2": 0.7062107194719671
+    },
+    "test_metrics": {
+      "rmse": 0.008163662662516532,
+      "mae": 0.004673791195801717,
+      "r2": 0.613300301983603
+    },
+    "directional_accuracy_val": 0.693160100586756,
+    "directional_accuracy_test": 0.6813925652337471,
+    "regime_split_val": {
+      "calm_rmse": 0.00645331616495646,
+      "stressed_rmse": 0.012396905062146465
+    },
+    "spike_bias_val": {
+      "spike_bias": 0.013968948353658757,
+      "spike_actual_mean": 0.06373679554437364,
+      "relative_error_pct": 21.91661540927886,
+      "n_spike_obs": 5965
+    },
+    "spike_bias_test": {
+      "spike_bias": 0.009103965377578568,
+      "spike_actual_mean": 0.05080332682731911,
+      "relative_error_pct": 17.92001812897611,
+      "n_spike_obs": 14621
+    },
+    "error_distribution_test": {
+      "error_mean": -0.0005112069078463886,
+      "error_std": 0.008147641104315817,
+      "pct_within_1sd": 87.63858965151671,
+      "pct_within_2sd": 96.62802229745905
+    },
+    "top_feature_importance": [
+      {
+        "feature": "High_Low_Range",
+        "importance": 0.2558136582374573
+      },
+      {
+        "feature": "YZVol_5D",
+        "importance": 0.2383737713098526
+      },
+      {
+        "feature": "YZVol_20D_x_VolumeRatio",
+        "importance": 0.11206267774105072
+      },
+      {
+        "feature": "YZVol_10D",
+        "importance": 0.10246281325817108
+      },
+      {
+        "feature": "YZVol_20D",
+        "importance": 0.0799139067530632
+      },
+      {
+        "feature": "YZVol_60D",
+        "importance": 0.06549220532178879
+      },
+      {
+        "feature": "Negative_Return_5D",
+        "importance": 0.029183128848671913
+      },
+      {
+        "feature": "YZVol_120D",
+        "importance": 0.013685031794011593
+      },
+      {
+        "feature": "Absolute_Gap",
+        "importance": 0.011593938805162907
+      },
+      {
+        "feature": "Lag_YZVol_60D",
+        "importance": 0.009317347779870033
+      },
+      {
+        "feature": "Cumulative_Return_5D",
+        "importance": 0.008551349863409996
+      },
+      {
+        "feature": "Return_5D",
+        "importance": 0.00794300064444542
+      },
+      {
+        "feature": "Return_20D",
+        "importance": 0.007684200070798397
+      },
+      {
+        "feature": "YZVol_252D",
+        "importance": 0.005598928779363632
+      },
+      {
+        "feature": "Upper_Shadow",
+        "importance": 0.004445177037268877
+      }
+    ],
+    "per_stock_val": {
+      "mean_per_stock_rmse": 0.009070762092221242,
+      "worst_ticker": "OXY",
+      "worst_rmse": 0.027925118053568346,
+      "best_ticker": "VZ",
+      "best_rmse": 0.0041567732495260525
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "High_Low_Range",
+      "mean_abs_shap": 0.0029470904264599085
+    },
+    {
+      "feature": "YZVol_5D",
+      "mean_abs_shap": 0.001994932536035776
+    },
+    {
+      "feature": "YZVol_20D_x_VolumeRatio",
+      "mean_abs_shap": 0.0012493052054196596
+    },
+    {
+      "feature": "YZVol_60D",
+      "mean_abs_shap": 0.0011285600485280156
+    },
+    {
+      "feature": "Absolute_Gap",
+      "mean_abs_shap": 0.0007355846464633942
+    },
+    {
+      "feature": "VIX_ZScore_20D",
+      "mean_abs_shap": 0.0006820257403887808
+    },
+    {
+      "feature": "YZVol_10D",
+      "mean_abs_shap": 0.0005847963620908558
+    },
+    {
+      "feature": "YZVol_252D",
+      "mean_abs_shap": 0.0005706658703275025
+    },
+    {
+      "feature": "YZVol_120D",
+      "mean_abs_shap": 0.00041092478204518557
+    },
+    {
+      "feature": "Treasury_10Y_Level",
+      "mean_abs_shap": 0.00035223033046349883
+    },
+    {
+      "feature": "Lower_Shadow",
+      "mean_abs_shap": 0.0003408264019526541
+    },
+    {
+      "feature": "YZVol_5D_div_20D",
+      "mean_abs_shap": 0.00033421555417589843
+    },
+    {
+      "feature": "YZVol_20D",
+      "mean_abs_shap": 0.0002836373168975115
+    },
+    {
+      "feature": "VIX_Level",
+      "mean_abs_shap": 0.0002653108967933804
+    },
+    {
+      "feature": "Upper_Shadow",
+      "mean_abs_shap": 0.00024638129980303347
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "timestamp": "2026-08-15_1719",
+  "n_tickers": 130,
+  "n_features": 50,
+  "optuna_best_params": {
+    "max_depth": 8,
+    "learning_rate": 0.026277794348920924,
+    "n_estimators": 315,
+    "subsample": 0.6413289118539406,
+    "colsample_bytree": 0.8759247434730442,
+    "reg_alpha": 0.02655917705215416,
+    "reg_lambda": 0.8764822581622167
+  },
+  "optuna_trials_run": 6,
+  "data_integrity": {
+    "no_duplicates": {
+      "duplicate_rows": 0,
+      "passed": true
+    },
+    "no_missing_values": {
+      "nan_count": 0,
+      "passed": true
+    },
+    "no_bad_prices": {
+      "bad_prices": 0,
+      "high_less_than_low": 0,
+      "passed": true
+    },
+    "crisis_2007_coverage": {
+      "earliest_usable_date": "2007-03-30",
+      "crisis_start_target": "2007-08-01",
+      "passed": true
+    },
+    "no_lookahead_spot_check": {
+      "first_valid_index": 0,
+      "passed": false
+    },
+    "all_passed": false
+  },
+  "split_integrity": {
+    "no_overlap": {
+      "train_val_overlap": 0,
+      "val_test_overlap": 0,
+      "train_test_overlap": 0,
+      "passed": true
+    },
+    "chronological_order": {
+      "train_max_date": "2019-12-31",
+      "val_min_date": "2020-01-02",
+      "val_max_date": "2021-12-31",
+      "test_min_date": "2022-01-03",
+      "passed": true
+    },
+    "consistent_columns": {
+      "n_features": 50,
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "performance": {
+    "overfitting_train_vs_val": {
+      "train": {
+        "rmse": 0.004854788216981409,
+        "mae": 0.002833060565705784,
+        "r2": 0.8572985653210787
+      },
+      "val": {
+        "rmse": 0.010143097833267925,
+        "mae": 0.005709497526745225,
+        "r2": 0.6748959546168662
+      },
+      "rmse_gap": 0.005288309616286516
+    },
+    "val_vs_test_consistency": {
+      "val_metrics": {
+        "rmse": 0.010143097833267925,
+        "mae": 0.005709497526745225,
+        "r2": 0.6748959546168662
+      },
+      "test_metrics": {
+        "rmse": 0.00877020015046459,
+        "mae": 0.005314721824728027,
+        "r2": 0.5526039846287785
+      },
+      "rmse_change_pct": -13.535289764241709,
+      "r2_change": -0.12229196998808778,
+      "flagged_possible_val_overfit": false
+    },
+    "val_metrics": {
+      "rmse": 0.010143097833267925,
+      "mae": 0.005709497526745225,
+      "r2": 0.6748959546168662
+    },
+    "test_metrics": {
+      "rmse": 0.00877020015046459,
+      "mae": 0.005314721824728027,
+      "r2": 0.5526039846287785
+    },
+    "directional_accuracy_val": 0.6653972964061985,
+    "directional_accuracy_test": 0.6664505694273646,
+    "regime_split_val": {
+      "calm_rmse": 0.006677757594759565,
+      "stressed_rmse": 0.013052945152951882
+    },
+    "spike_bias_val": {
+      "spike_bias": 0.01396496346103726,
+      "spike_actual_mean": 0.06359802397730789,
+      "relative_error_pct": 21.95817194889582,
+      "n_spike_obs": 6066
+    },
+    "spike_bias_test": {
+      "spike_bias": 0.0047374915758477175,
+      "spike_actual_mean": 0.05078412608022719,
+      "relative_error_pct": 9.328685834553054,
+      "n_spike_obs": 14963
+    },
+    "error_distribution_test": {
+      "error_mean": -0.0016763825433290574,
+      "error_std": 0.00860849303000419,
+      "pct_within_1sd": 85.11936587713201,
+      "pct_within_2sd": 95.63505854675721
+    },
+    "top_feature_importance": [
+      {
+        "feature": "High_Low_Range",
+        "importance": 0.37961164116859436
+      },
+      {
+        "feature": "YZVol_5D",
+        "importance": 0.27192315459251404
+      },
+      {
+        "feature": "YZVol_10D",
+        "importance": 0.05286571383476257
+      },
+      {
+        "feature": "YZVol_20D_x_VolumeRatio",
+        "importance": 0.043780677020549774
+      },
+      {
+        "feature": "YZVol_20D",
+        "importance": 0.022870374843478203
+      },
+      {
+        "feature": "YZVol_60D",
+        "importance": 0.021206552162766457
+      },
+      {
+        "feature": "Lag_YZVol_60D",
+        "importance": 0.013285921886563301
+      },
+      {
+        "feature": "Absolute_Gap",
+        "importance": 0.010417059063911438
+      },
+      {
+        "feature": "Return_5D",
+        "importance": 0.009392734616994858
+      },
+      {
+        "feature": "VIX_ZScore_20D",
+        "importance": 0.008431077934801579
+      },
+      {
+        "feature": "YZVol_120D",
+        "importance": 0.007419305387884378
+      },
+      {
+        "feature": "Treasury_10Y_Level",
+        "importance": 0.006640956737101078
+      },
+      {
+        "feature": "YZVol_252D",
+        "importance": 0.006502802483737469
+      },
+      {
+        "feature": "Treasury_10Y_2Y_Spread",
+        "importance": 0.005867703352123499
+      },
+      {
+        "feature": "Treasury_2Y_Level",
+        "importance": 0.005659107118844986
+      }
+    ],
+    "per_stock_val": {
+      "mean_per_stock_rmse": 0.009588312501829533,
+      "worst_ticker": "OXY",
+      "worst_rmse": 0.02764196324597877,
+      "best_ticker": "VZ",
+      "best_rmse": 0.004373221896336047
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "High_Low_Range",
+      "mean_abs_shap": 0.0032541255932301283
+    },
+    {
+      "feature": "YZVol_5D",
+      "mean_abs_shap": 0.003199429251253605
+    },
+    {
+      "feature": "YZVol_20D_x_VolumeRatio",
+      "mean_abs_shap": 0.0009687324054539204
+    },
+    {
+      "feature": "VIX_ZScore_20D",
+      "mean_abs_shap": 0.0007594041526317596
+    },
+    {
+      "feature": "YZVol_252D",
+      "mean_abs_shap": 0.0006046242197044194
+    },
+    {
+      "feature": "Lag_YZVol_60D",
+      "mean_abs_shap": 0.0005614976398646832
+    },
+    {
+      "feature": "Absolute_Gap",
+      "mean_abs_shap": 0.0005127608892507851
+    },
+    {
+      "feature": "YZVol_60D",
+      "mean_abs_shap": 0.0004936991608701646
+    },
+    {
+      "feature": "Treasury_10Y_Level",
+      "mean_abs_shap": 0.00043829885544255376
+    },
+    {
+      "feature": "YZVol_10D",
+      "mean_abs_shap": 0.0004348189104348421
+    },
+    {
+      "feature": "YZVol_120D",
+      "mean_abs_shap": 0.0004153019399382174
+    },
+    {
+      "feature": "Treasury_10Y_2Y_Spread",
+      "mean_abs_shap": 0.00035641869180835783
+    },
+    {
+      "feature": "Lower_Shadow",
+      "mean_abs_shap": 0.00033623463241383433
+    },
+    {
+      "feature": "YZVol_20D",
+      "mean_abs_shap": 0.00026690325466915965
+    },
+    {
+      "feature": "Upper_Shadow",
+      "mean_abs_shap": 0.00026142553542740643
+    }
+  ]
+}

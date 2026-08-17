@@ -1,0 +1,62 @@
+[
+  {
+    "feature": "High_Low_Range",
+    "mean_abs_shap": 0.0029470904264599085
+  },
+  {
+    "feature": "YZVol_5D",
+    "mean_abs_shap": 0.001994932536035776
+  },
+  {
+    "feature": "YZVol_20D_x_VolumeRatio",
+    "mean_abs_shap": 0.0012493052054196596
+  },
+  {
+    "feature": "YZVol_60D",
+    "mean_abs_shap": 0.0011285600485280156
+  },
+  {
+    "feature": "Absolute_Gap",
+    "mean_abs_shap": 0.0007355846464633942
+  },
+  {
+    "feature": "VIX_ZScore_20D",
+    "mean_abs_shap": 0.0006820257403887808
+  },
+  {
+    "feature": "YZVol_10D",
+    "mean_abs_shap": 0.0005847963620908558
+  },
+  {
+    "feature": "YZVol_252D",
+    "mean_abs_shap": 0.0005706658703275025
+  },
+  {
+    "feature": "YZVol_120D",
+    "mean_abs_shap": 0.00041092478204518557
+  },
+  {
+    "feature": "Treasury_10Y_Level",
+    "mean_abs_shap": 0.00035223033046349883
+  },
+  {
+    "feature": "Lower_Shadow",
+    "mean_abs_shap": 0.0003408264019526541
+  },
+  {
+    "feature": "YZVol_5D_div_20D",
+    "mean_abs_shap": 0.00033421555417589843
+  },
+  {
+    "feature": "YZVol_20D",
+    "mean_abs_shap": 0.0002836373168975115
+  },
+  {
+    "feature": "VIX_Level",
+    "mean_abs_shap": 0.0002653108967933804
+  },
+  {
+    "feature": "Upper_Shadow",
+    "mean_abs_shap": 0.00024638129980303347
+  }
+]
